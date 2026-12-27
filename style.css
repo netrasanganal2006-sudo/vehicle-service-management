@@ -1,0 +1,483 @@
+/* DASHBOARD DESIGN */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #06172d;
+    padding: 25px 15px;
+    border-right: 1px solid #1685df;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    color: #8baed0;
+    margin-bottom: 35px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 15px;
+    margin-bottom: 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #087ff5;
+}
+
+.sidebar nav .logout {
+    margin-top: 35px;
+    color: #ff7777;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background: linear-gradient(135deg, #07152e, #102d52);
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #24618e;
+}
+
+.welcome {
+    margin: 35px 0;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #a8c6e5;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #102b4a;
+    padding: 25px;
+    border: 1px solid #1685df;
+    border-radius: 12px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.card h1 {
+    font-size: 35px;
+    color: #29a5ff;
+}
+
+.section-title {
+    margin: 40px 0 20px;
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.action-card {
+    background: #102b4a;
+    border: 1px solid #1685df;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.action-card:hover {
+    background: #164c7e;
+    transform: translateY(-5px);
+}
+
+.action-card span {
+    font-size: 40px;
+}
+
+.action-card h3 {
+    margin-top: 15px;
+}
+
+@media (max-width: 800px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .actions {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        width: 190px;
+    }
+}
+/* ADD VEHICLE FORM */
+
+.form-container {
+    background: #102b4a;
+    padding: 35px;
+    border: 1px solid #1685df;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-grid label {
+    display: block;
+    margin-bottom: 10px;
+    color: #d5e8ff;
+}
+
+.form-grid input,
+.form-grid select {
+    width: 100%;
+    padding: 14px;
+    background: #071a30;
+    border: 1px solid #3475a9;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+}
+
+.form-container button {
+    width: 200px;
+    margin-right: 15px;
+}
+
+.clear-btn {
+    background: #52677d;
+}
+
+@media(max-width: 700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* GLOBAL TEXT AND DASHBOARD FIX */
+
+body {
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, h4, label {
+    color: #ffffff;
+}
+
+.main-content {
+    color: #ffffff;
+}
+
+.topbar h2,
+.welcome h1,
+.section-title {
+    color: #ffffff;
+}
+
+.card h3 {
+    color: #d9eaff;
+}
+
+.action-card h3 {
+    color: #ffffff;
+}
+
+.sidebar h2 {
+    color: #ffffff;
+}
+
+.sidebar p {
+    color: #9bb5d4;
+}
+
+input, select {
+    color: #ffffff;
+}
+
+input::placeholder {
+    color: #9bb5d4;
+}
+/* LOGIN PAGE - FINAL DESIGN */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #020c1b, #08264a, #06152c);
+}
+
+.login-card {
+    width: 400px;
+    padding: 40px;
+    background: #102541;
+    border: 1px solid #1685df;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.login-card h1 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-card h2 {
+    color: #45aaff;
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.login-card .logo {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.login-card label {
+    display: block;
+    text-align: left;
+    color: #d5e8ff;
+    margin: 15px 0 8px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #3475a9;
+    border-radius: 8px;
+    background: #071a30;
+    color: white;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: #087ff5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #0063c7;
+}
+
+.login-card .footer {
+    color: #9bb5d4;
+    font-size: 12px;
+    margin-top: 25px;
+}
+/* VIEW VEHICLES TABLE */
+
+.table-container {
+    background: #102b4a;
+    padding: 25px;
+    border: 1px solid #1685df;
+    border-radius: 12px;
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    min-width: 650px;
+}
+
+th {
+    background: #087ff5;
+    padding: 16px;
+    text-align: left;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #315474;
+}
+
+tr:hover {
+    background: #183b5e;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #087ff5;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+/* SEARCH VEHICLE PAGE */
+
+.search-container {
+    background: #102b4a;
+    border: 1px solid #1685df;
+    border-radius: 15px;
+    padding: 35px;
+    margin-top: 25px;
+}
+
+.search-container label {
+    display: block;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.search-box {
+    display: flex;
+    gap: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    background: #071a30;
+    border: 1px solid #3475a9;
+    border-radius: 8px;
+    color: white;
+}
+
+.search-box button {
+    width: 130px;
+    margin-top: 0;
+}
+
+.search-result {
+    margin-top: 30px;
+    padding: 20px;
+    background: #071a30;
+    border-radius: 10px;
+    color: white;
+    line-height: 2;
+}
+
+.search-result h3 {
+    color: #38a5ff;
+    margin-bottom: 15px;
+}
+
+.search-result p {
+    border-bottom: 1px solid #294968;
+}
+
+@media(max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
+/* SEARCH VEHICLE PAGE - LAYOUT FIX */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b1b35;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.sidebar {
+    width: 300px;
+    min-width: 300px;
+    min-height: 100vh;
+    background: #07182d;
+    padding: 25px 15px;
+    box-sizing: border-box;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 40px;
+    background: #0b1b35;
+    box-sizing: border-box;
+}
+
+.search-container {
+    width: 100%;
+    margin-top: 25px;
+    padding: 35px;
+    background: #142d4d;
+    border: 1px solid #1685e8;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.search-container label {
+    display: block;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.search-container input {
+    width: 70%;
+    padding: 14px;
+    border: 1px solid #1685e8;
+    border-radius: 7px;
+    background: #07182d;
+    color: white;
+    font-size: 15px;
+}
+
+.search-container button {
+    padding: 14px 22px;
+    background: #087df0;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-container button:hover {
+    background: #0065ca;
+}

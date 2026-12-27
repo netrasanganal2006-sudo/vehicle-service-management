@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Vehicles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🚗 Vehicle Service</h2>
+        <p>Management System</p>
+
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="add_vehicle.html">🚘 Add Vehicle</a>
+            <a href="view_vehicles.html" class="active">📋 View Vehicles</a>
+            <a href="search_vehicle.html">🔍 Search Vehicle</a>
+            <a href="/logout" class="logout">🚪 Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>View Vehicles</h2>
+            <span>👤 Admin</span>
+        </header>
+
+        <section class="welcome">
+            <h1>📋 All Registered Vehicles</h1>
+            <p>View all vehicles registered in the system.</p>
+        </section>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vehicle Number</th>
+                        <th>Owner Name</th>
+                        <th>Vehicle Type</th>
+                        <th>Service Type</th>
+                        <th>Service Date</th>
+                        <th>Service Cost</th>
+                    </tr>
+                </thead>
+
+                <tbody id="vehicleTable">
+                    <tr>
+                        <td colspan="6">Loading vehicles...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <a href="dashboard.html" class="back-button">
+            ← Back to Dashboard
+        </a>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

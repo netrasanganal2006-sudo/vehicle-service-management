@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Vehicle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>🚗 Vehicle Service</h2>
+        <p>Management System</p>
+
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="add_vehicle.html">🚘 Add Vehicle</a>
+            <a href="view_vehicles.html">📋 View Vehicles</a>
+            <a href="search_vehicle.html">🔍 Search Vehicle</a>
+            <a href="delete_vehicle.html" class="active">🗑️ Delete Vehicle</a>
+            <a href="/logout" class="logout">🚪 Logout</a>
+        </nav>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Delete Vehicle</h2>
+            <span>👤 Admin</span>
+        </header>
+
+        <section class="welcome">
+
+            <h1>🗑️ Remove Vehicle</h1>
+
+            <p>
+                Delete a registered vehicle using its registration number.
+            </p>
+
+        </section>
+
+        <!-- DELETE FORM -->
+        <div class="search-container">
+
+            <form id="deleteForm">
+
+                <label>Vehicle Registration Number</label>
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="deleteVehicleNumber"
+                        placeholder="Example: KA09AB1234"
+                        required>
+
+                    <button type="submit">
+                        Delete Vehicle
+                    </button>
+
+                </div>
+
+            </form>
+
+            <div id="deleteResult" class="search-result">
+                Enter a vehicle number to delete.
+            </div>
+
+        </div>
+
+        <a href="dashboard.html" class="back-button">
+            ← Back to Dashboard
+        </a>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

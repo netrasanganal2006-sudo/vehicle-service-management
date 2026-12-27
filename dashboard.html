@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - Vehicle Service</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🚗 Vehicle Service</h2>
+        <p>Management System</p>
+
+        <nav>
+            <a href="dashboard.html" class="active">🏠 Dashboard</a>
+            <a href="add_vehicle.html">🚘 Add Vehicle</a>
+            <a href="view_vehicles.html">📋 View Vehicles</a>
+            <a href="search_vehicle.html">🔍 Search Vehicle</a>
+            <a href="dashboard.html">📊 Reports</a>
+            <a href="/logout" class="logout">🚪 Logout</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Admin Dashboard</h2>
+            <span>👤 Admin</span>
+        </header>
+
+        <section class="welcome">
+            <h1>Welcome, Admin! 👋</h1>
+            <p>Manage your vehicle services efficiently.</p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>🚗 Total Vehicles</h3>
+                <h1>0</h1>
+            </div>
+
+            <div class="card">
+                <h3>🔧 In Service</h3>
+                <h1>0</h1>
+            </div>
+
+            <div class="card">
+                <h3>📅 Service Due</h3>
+                <h1>0</h1>
+            </div>
+
+            <div class="card">
+                <h3>✅ Completed</h3>
+                <h1>0</h1>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <h2 class="section-title">Quick Actions</h2>
+
+        <section class="actions">
+
+            <a href="add_vehicle.html" class="action-card">
+                <span>➕</span>
+                <h3>Add Vehicle</h3>
+            </a>
+
+            <a href="view_vehicles.html" class="action-card">
+                <span>📋</span>
+                <h3>View Vehicles</h3>
+            </a>
+
+            <a href="search_vehicle.html" class="action-card">
+                <span>🔍</span>
+                <h3>Search Vehicle</h3>
+            </a>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Vehicle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>🚗 Vehicle Service</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add_vehicle.html">Add Vehicle</a>
+            <a href="view_vehicles.html">View Vehicles</a>
+            <a href="search_vehicle.html" class="active">Search Vehicle</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Search Vehicle</h1>
+        <p>Find vehicle details using the registration number.</p>
+
+        <div class="search-container">
+
+            <form id="searchForm">
+                <label>Vehicle Registration Number</label>
+
+                <input
+                    type="text"
+                    id="vehicleNumber"
+                    placeholder="Enter vehicle number"
+                    required
+                >
+
+                <button type="submit">Search Vehicle</button>
+            </form>
+
+            <div id="searchResult"></div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Vehicle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>🚗 Vehicle Service</h2>
+        <p>Management System</p>
+
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="add_vehicle.html" class="active">🚘 Add Vehicle</a>
+            <a href="view_vehicles.html">📋 View Vehicles</a>
+            <a href="search_vehicle.html">🔍 Search Vehicle</a>
+            <a href="/logout" class="logout">🚪 Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Add Vehicle</h2>
+            <span>👤 Admin</span>
+        </header>
+
+        <section class="welcome">
+            <h1>🚘 Add New Vehicle</h1>
+            <p>Enter vehicle and service information.</p>
+        </section>
+
+        <div class="form-container">
+
+            <form action="/add" method="POST">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Vehicle Number</label>
+                        <input type="text" name="vehicle_number"
+                               placeholder="KA09AB1234" required>
+                    </div>
+
+                    <div>
+                        <label>Owner Name</label>
+                        <input type="text" name="owner_name"
+                               placeholder="Enter owner name" required>
+                    </div>
+
+                    <div>
+                        <label>Vehicle Type</label>
+                        <select name="vehicle_type" required>
+                            <option value="">Select type</option>
+                            <option>Car</option>
+                            <option>Bike</option>
+                            <option>Scooter</option>
+                            <option>Truck</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Service Type</label>
+                        <select name="service_type" required>
+                            <option value="">Select service</option>
+                            <option>General Service</option>
+                            <option>Oil Change</option>
+                            <option>Brake Service</option>
+                            <option>Engine Service</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Service Date</label>
+                        <input type="date" name="service_date" required>
+                    </div>
+
+                    <div>
+                        <label>Service Cost (₹)</label>
+                        <input type="number" name="service_cost"
+                               placeholder="Enter cost" min="0" required>
+                    </div>
+
+                </div>
+
+                <button type="submit">💾 Save Vehicle</button>
+
+                <button type="reset" class="clear-btn">Clear</button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
